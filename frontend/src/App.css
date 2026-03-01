@@ -1,0 +1,4 @@
+/* App-level overrides: kept minimal, system styles live in index.css */
+#root {
+  width: 100%;
+}
